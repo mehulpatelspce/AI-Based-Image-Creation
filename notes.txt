@@ -1,0 +1,22 @@
+source ~/AI/comfy-env/bin/activate
+
+cd ~/AI/apps/ComfyUI
+
+python main.py --listen 0.0.0.0 --port 8180
+---------------------
+cd ~/AI/VisionForgeAI
+
+python3 -m venv .venv
+
+source .venv/bin/activate
+
+----------------------
+
+
+
+
+lsof -t -i:8180
+
+463310
+
+kill  463310
